@@ -10,7 +10,8 @@ export default {
         }
       },
       fontFamily: {
-        display: ['ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto', 'Inter', 'sans-serif']
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto', 'sans-serif'],
+        display: ['Inter', 'ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto', 'sans-serif']
       },
       boxShadow: {
         soft: "0 10px 25px -10px rgba(0,0,0,0.5)"
